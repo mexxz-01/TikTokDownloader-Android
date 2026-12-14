@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TikTokDownloader</string>
+    <string name="watermark_text">MADE BY MEXXZ ❤️</string>
+    <string name="download_channel_name">Active Media Downloads</string>
+    <string name="download_channel_desc">Shows live progress while downloading in the background</string>
+    <string name="completed_channel_name">Completed Downloads</string>
+    <string name="completed_channel_desc">Notifies when a video or audio download finishes</string>
+</resources>

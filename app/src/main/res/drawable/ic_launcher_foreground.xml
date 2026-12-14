@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Cyan orbital ring -->
+    <path
+        android:pathData="M71.5,73.4 A26,26 0 1 0 36.5,73.4"
+        android:fillColor="#00000000"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="28"
+                android:startY="28"
+                android:endX="80"
+                android:endY="80"
+                android:type="linear">
+                <item android:offset="0" android:color="#FF38BDF8" />
+                <item android:offset="1" android:color="#FF25F4EE" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Crimson TikTok card -->
+    <path
+        android:pathData="M43.5,38 L64.5,38 A6,6 0 0 1 70.5,44 L70.5,58 A6,6 0 0 1 64.5,64 L43.5,64 A6,6 0 0 1 37.5,58 L37.5,44 A6,6 0 0 1 43.5,38 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="37.5"
+                android:startY="38"
+                android:endX="70.5"
+                android:endY="64"
+                android:type="linear">
+                <item android:offset="0" android:color="#FFFF2E54" />
+                <item android:offset="1" android:color="#FFC81038" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- White downward arrow stem -->
+    <path
+        android:pathData="M54,44.5 L54,58.5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round" />
+
+    <!-- White downward arrow chevron -->
+    <path
+        android:pathData="M45.5,51.5 L54,59.5 L62.5,51.5"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Cyan base tray bar -->
+    <path
+        android:pathData="M43,70.5 L65,70.5"
+        android:strokeColor="#FF38BDF8"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round" />
+</vector>
